@@ -37,6 +37,8 @@ Untuk menjalankan di Android, gunakan Expo Go jika kompatibel dengan versi SDK y
 5. Setelah workflow sukses, buka run tersebut, unduh artifact `bloom-period-tracker-apk`.
 6. Ekstrak ZIP artifact dan pasang `app-debug.apk` di Android.
 
+APK ini standalone tanpa Metro: plugin lokal `plugins/withEmbeddedBundle.js` mengosongkan `debuggableVariants` saat `expo prebuild`, sehingga JS bundle (`assets/index.android.bundle`) tertanam di APK debug. Tanpa plugin itu, `assembleDebug` tidak menanam bundle dan APK menampilkan error merah "Unable to load script" di HP karena mencari Metro. Alternatif setara adalah `./gradlew assembleRelease`. APK uji ini ditandatangani debug keystore, cocok untuk uji pribadi, bukan distribusi Play Store. Jika memasang di atas versi lama gagal karena tanda tangan berbeda, uninstall versi lama dulu.
+
 Repository private memakai kuota GitHub Actions sesuai paket akun. Jangan berasumsi semua build private gratis tanpa batas.
 
 ## Catatan privasi
