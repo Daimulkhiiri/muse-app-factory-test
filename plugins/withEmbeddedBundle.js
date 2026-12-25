@@ -19,12 +19,18 @@ module.exports = function withEmbeddedBundle(config) {
         'build.gradle'
       );
       let contents = fs.readFileSync(buildGradle, 'utf8');
-      if (/debuggableVariants\s*=/.test(contents)) {
-        contents = contents.replace(
-          /debuggableVariants\s*=\s*\[[^\]]*\]/,
-          'debuggableVariants = []'
-        );
-      } else {
+      // The template ships debuggableVariants as a commented example, so
+      // remove every existing line (commented or not) and insert one active
+      // line right after the react block opens.
+      contents = contents.replace(
+        /^[ \t]*\/\/[ \t]*debuggableVariants\s*=.*$/gm,
+        ''
+      );
+      contents = contents.replace(
+        /^[ \t]*debuggableVariants\s*=.*$/gm,
+        ''
+      );
+      if (!/debuggableVariants\s*=\s*\[\]/.test(contents)) {
         contents = contents.replace(
           /react\s*\{/,
           'react {\n    debuggableVariants = []'
