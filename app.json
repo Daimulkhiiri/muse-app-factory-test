@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Bloom Period Tracker",
+    "slug": "bloom-period-tracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.muse.bloomperiodtracker"
+    },
+    "plugins": [
+      "expo-sqlite"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+INSTRUKSI UNTUK M.U.S.E
+
+Ini starter project Bloom Period Tracker. Jangan mulai dari nol dan jangan mengubah arsitektur tanpa alasan.
+
+Target:
+- Android APK.
+- Desain soft pink.
+- Offline-first.
+- Tanpa akun dan tanpa PIN.
+- Data siklus disimpan lokal di SQLite.
+- Berbagi ringkasan secara manual melalui Android Share Sheet, pengguna memilih WhatsApp sendiri.
+- Build gratis melalui GitHub Actions jika repository public.
+
+Langkah:
+1. Baca README.md dan periksa semua file.
+2. Periksa kompatibilitas versi Expo/dependensi. Jalankan npm install, npx expo install --fix, dan npx expo-doctor.
+3. Jangan upload data menstruasi asli ke GitHub, log, atau layanan cloud.
+4. Periksa algoritma prediksi. Jelaskan bahwa semua prediksi kalender adalah estimasi dan bukan kontrasepsi.
+5. Perbaiki error yang ditemukan tanpa menambah backend, analitik, login, iklan, atau API berbayar.
+6. Minta persetujuan pemilik sebelum membuat repository public karena source code akan terlihat publik.
+7. Push proyek ke repo yang disetujui.
+8. Jalankan workflow .github/workflows/build-apk.yml.
+9. Tunggu workflow sukses, unduh artifact, verifikasi APK ada dan ukuran file masuk akal.
+10. Kirim APK atau tautan artifact kepada pemilik melalui Telegram.
+
+Jangan mengklaim APK selesai sebelum file APK benar-benar berhasil dibuat dan diverifikasi.
