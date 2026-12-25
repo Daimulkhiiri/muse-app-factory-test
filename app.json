@@ -9,7 +9,8 @@
       "package": "com.muse.bloomperiodtracker"
     },
     "plugins": [
-      "expo-sqlite"
+      "expo-sqlite",
+      "./plugins/withEmbeddedBundle.js"
     ]
   }
 }
